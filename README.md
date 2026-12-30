@@ -36,7 +36,7 @@
 1. **Etalase Publik (Landing Page):** Pengenalan platform, katalog barang sewa, destinasi wisata alam, testimoni pengguna, dan profil perusahaan.
 2. **Portal Mitra Toko (Customer Dashboard):** Manajemen inventaris & varian, **Kasir Offline (POS)**, alur penyewaan & denda, promo diskon toko, pengaturan biaya antar, pengajuan iklan **Midtrans Snap**, chat admin, dan laporan keuangan PDF.
 3. **Panel Administrator (Developer Dashboard):** Analitik menyeluruh platform, manajemen pengguna & admin, **moderasi produk & iklan (suspend/pemulihan)**, CMS artikel wisata & berita, live chat & feedback WebSocket, serta rekap keuangan platform (Export/Import CSV).
-4. **REST API (`auth:sanctum`):** Layanan API terpadu untuk aplikasi mobile [**KampSewa App (Flutter)**](https://github.com/dersterngreifer/marketplace-kampsewa-app), lengkap dengan **AI Deteksi KTP Roboflow**, **Watermark Otomatis Bukti Jaminan**, **OTP WhatsApp**, **Live Chat**, dan **Notifikasi In-App**.
+4. **REST API (`auth:sanctum`):** Layanan API terpadu untuk aplikasi mobile [**KampSewa App (Flutter)**](https://github.com/gungzzlee/marketplace-kampsewa-app), lengkap dengan **AI Deteksi KTP Roboflow**, **Watermark Otomatis Bukti Jaminan**, **OTP WhatsApp**, **Live Chat**, dan **Notifikasi In-App**.
 
 ---
 
@@ -44,9 +44,9 @@
 
 | Repositori | Peran | Teknologi Utama |
 |---|---|---|
-| 🌐 [`marketplace-kampsewa-web`](https://github.com/dersterngreifer/marketplace-kampsewa-web) | **Landing Page, Portal Mitra, Admin Panel & REST API** *(repo ini)* | Laravel 10, Blade, Sanctum, Reverb, Midtrans, DomPDF, Roboflow |
-| 📱 [`marketplace-kampsewa-app`](https://github.com/dersterngreifer/marketplace-kampsewa-app) | **Aplikasi Mobile Penyewa & Mitra (Android / iOS)** | Flutter, Dart, GetX, Dio, SQLite (`sqflite`) |
-| 💬 [`marketplace-kampsewa-wa-gateway`](https://github.com/dersterngreifer/marketplace-kampsewa-wa-gateway) | **Gateway Pengiriman OTP WhatsApp** | Node.js HTTP Server (`localhost:3000/api/send-otp`) |
+| 🌐 [`marketplace-kampsewa-web`](https://github.com/gungzzlee/marketplace-kampsewa-web) | **Landing Page, Portal Mitra, Admin Panel & REST API** *(repo ini)* | Laravel 10, Blade, Sanctum, Reverb, Midtrans, DomPDF, Roboflow |
+| 📱 [`marketplace-kampsewa-app`](https://github.com/gungzzlee/marketplace-kampsewa-app) | **Aplikasi Mobile Penyewa & Mitra (Android / iOS)** | Flutter, Dart, GetX, Dio, SQLite (`sqflite`) |
+| 💬 [`marketplace-kampsewa-wa-gateway`](https://github.com/gungzzlee/marketplace-kampsewa-wa-gateway) | **Gateway Pengiriman OTP WhatsApp** | Node.js HTTP Server (`localhost:3000/api/send-otp`) |
 
 ---
 
@@ -224,7 +224,7 @@ marketplace-kampsewa-web/
 
 1. **Clone repositori:**
    ```bash
-   git clone https://github.com/dersterngreifer/marketplace-kampsewa-web.git
+   git clone https://github.com/gungzzlee/marketplace-kampsewa-web.git
    cd marketplace-kampsewa-web
    ```
 
@@ -324,9 +324,9 @@ Proyek ini dirilis di bawah **KampSewa Web — Portfolio & Non-Commercial Attrib
 - 📌 **Wajib Atribusi (Credit):** Setiap penggunaan untuk portfolio, fork, atau showcase wajib mencantumkan kredit pembuat asli dan tautan sumber GitHub secara jelas:
 
 ```text
-Original Project: KampSewa Web by Agung Kurniawan — Source: https://github.com/dersterngreifer/marketplace-kampsewa-web
+Original Project: KampSewa Web by Agung Kurniawan — Source: https://github.com/gungzzlee/marketplace-kampsewa-web
 ```
 
 <p align="center">
-  <sub>Dibuat dengan ❤️ oleh <a href="https://github.com/dersterngreifer">Agung Kurniawan</a> untuk mendukung kegiatan outdoor &amp; pecinta alam Indonesia 🏕️</sub>
+  <sub>Dibuat dengan ❤️ oleh <a href="https://github.com/gungzzlee">Agung Kurniawan</a> untuk mendukung kegiatan outdoor &amp; pecinta alam Indonesia 🏕️</sub>
 </p>
